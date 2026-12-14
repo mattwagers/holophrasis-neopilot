@@ -1,0 +1,9 @@
+prime,w1,w2,correct
+FARMERS,milk,cows,J
+READY,kick,knots,F
+CHILDREN,knead,dough,J
+SAILORS,tie,balls,F
+READY,bakers,knead,J
+DOUGH,farmers,milk,J
+BAKERS,knead,cows,F
+READY,children,tie,F
